@@ -284,3 +284,6 @@ Keep `JWT_SECRET` out of Git, always compare hashed passwords, and use HTTPS in 
 - Static assets live in `public/`.
 - Database initialization lives in `src/config/db.js` and is re-used via the shared `pool` instance.
 - Routes/controllers follow a minimal layered structure (`routes/`, `controllers/`, `models/`).
+
+
+https://drive.google.com/drive/u/0/folders/1KtesouGzZAtJ7c0puj0iVs6wPrpRe-d0
